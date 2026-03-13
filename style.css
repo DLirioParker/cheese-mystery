@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f5eb;
+    color: #3c2f2f;
+}
+
+.game {
+    min-height: 100vh;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 20px 15px;
+    position: relative;
+}
+
+
+.game::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.game > * {
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #fffde7; 
+    text-shadow: 0 0 12px rgba(255, 193, 7, 0.8), 2px 2px 6px #000;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+}
+
+
+#menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 320px;
+    width: 100%;
+}
+
+button {
+    padding: 14px 24px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, #f4a261, #e76f51);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(231, 111, 81, 0.5);
+    background: linear-gradient(135deg, #e76f51, #d62828);
+}
+
+
+#game-screen {
+    max-width: 720px;
+    width: 100%;
+}
+
+#scene-text {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 24px 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+    color: #fffef7;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    text-shadow: 1px 1px 4px #000;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+#choices button {
+    background: linear-gradient(135deg, #8d5524, #a66d3a);
+    font-size: 1.05rem;
+    padding: 16px;
+}
+
+#choices button:hover {
+    background: linear-gradient(135deg, #a66d3a, #c68642);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(166, 109, 58, 0.5);
+}
